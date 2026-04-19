@@ -1,0 +1,35 @@
+# Git
+.git
+.gitignore
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+venv_comfy/
+
+# Local config
+.env
+.env.*
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Images / outputs (reduce image size)
+
+# Tests / dev files
+test.py
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.tar
+*.gz

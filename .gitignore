@@ -1,0 +1,41 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+venv_comfy/
+.env/
+.env.*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# JSON (optional – keep if these are generated, remove if important)
+# firstFrame.json
+# lastFrame.json
+
+# Images / outputs (adjust depending on your needs)
+images/*
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Temporary files
+*.tmp
+*.bak
+
+# Test artifacts
+.pytest_cache/
+.coverage
+
+# Misc
+*.swp
